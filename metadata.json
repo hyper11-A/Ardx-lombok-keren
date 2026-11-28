@@ -1,0 +1,8 @@
+{
+  "name": "ARDX LOMBOK KEREN",
+  "description": "Discover Lombok, Experience the Extraordinary. Panduan digital pariwisata, budaya Sasak, kuliner khas, dan peta interaktif Pulau Lombok, Nusa Tenggara Barat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
